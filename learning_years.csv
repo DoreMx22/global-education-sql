@@ -1,0 +1,638 @@
+country,code,year,learning_adjusted_years
+Afghanistan,AFG,2017,4.87
+Afghanistan,AFG,2018,4.95
+Afghanistan,AFG,2020,5.05
+Africa,,2017,4.93
+Africa,,2018,5.12
+Africa,,2020,5.12
+Albania,ALB,2010,7.38
+Albania,ALB,2017,8.92
+Albania,ALB,2018,8.85
+Albania,ALB,2020,8.95
+Algeria,DZA,2010,7.2
+Algeria,DZA,2017,6.84
+Algeria,DZA,2018,7.05
+Algeria,DZA,2020,7.09
+Angola,AGO,2017,4.11
+Angola,AGO,2018,4.23
+Angola,AGO,2020,4.23
+Antigua and Barbuda,ATG,2018,8.09
+Antigua and Barbuda,ATG,2020,8.44
+Argentina,ARG,2010,8.24
+Argentina,ARG,2017,8.87
+Argentina,ARG,2018,8.74
+Argentina,ARG,2020,8.41
+Armenia,ARM,2017,7.86
+Armenia,ARM,2018,8.07
+Armenia,ARM,2020,7.99
+Asia,,2017,7.83
+Asia,,2018,8.03
+Asia,,2020,8.04
+Australia,AUS,2010,11.06
+Australia,AUS,2017,11.55
+Australia,AUS,2018,11.41
+Australia,AUS,2020,11.22
+Austria,AUT,2010,10.85
+Austria,AUT,2017,11.67
+Austria,AUT,2018,11.28
+Austria,AUT,2020,10.91
+Azerbaijan,AZE,2010,6.88
+Azerbaijan,AZE,2017,8.75
+Azerbaijan,AZE,2018,9.37
+Azerbaijan,AZE,2020,8.28
+Bahrain,BHR,2010,8.42
+Bahrain,BHR,2017,9.6
+Bahrain,BHR,2018,9.52
+Bahrain,BHR,2020,9.29
+Bangladesh,BGD,2017,6.5
+Bangladesh,BGD,2018,6.0
+Bangladesh,BGD,2020,5.99
+Belarus,BLR,2020,10.78
+Belgium,BEL,2010,11.16
+Belgium,BEL,2017,11.14
+Belgium,BEL,2018,11.24
+Belgium,BEL,2020,11.18
+Benin,BEN,2010,4.97
+Benin,BEN,2017,5.73
+Benin,BEN,2018,5.64
+Benin,BEN,2020,5.67
+Bhutan,BTN,2020,6.33
+Bosnia and Herzegovina,BIH,2017,8.64
+Bosnia and Herzegovina,BIH,2018,8.64
+Bosnia and Herzegovina,BIH,2020,7.8
+Botswana,BWA,2010,5.11
+Botswana,BWA,2017,5.27
+Botswana,BWA,2018,5.07
+Botswana,BWA,2020,5.08
+Brazil,BRA,2010,7.65
+Brazil,BRA,2017,7.63
+Brazil,BRA,2018,7.77
+Brazil,BRA,2020,7.87
+Brunei,BRN,2020,9.22
+Bulgaria,BGR,2010,9.22
+Bulgaria,BGR,2017,10.29
+Bulgaria,BGR,2018,9.8
+Bulgaria,BGR,2020,8.69
+Burkina Faso,BFA,2010,3.16
+Burkina Faso,BFA,2017,4.2
+Burkina Faso,BFA,2018,4.35
+Burkina Faso,BFA,2020,4.53
+Burundi,BDI,2010,4.36
+Burundi,BDI,2017,5.08
+Burundi,BDI,2018,5.38
+Burundi,BDI,2020,5.16
+Cambodia,KHM,2017,6.9
+Cambodia,KHM,2018,6.85
+Cambodia,KHM,2020,6.84
+Cameroon,CMR,2010,5.45
+Cameroon,CMR,2017,5.5
+Cameroon,CMR,2018,5.29
+Cameroon,CMR,2020,5.29
+Canada,CAN,2010,11.43
+Canada,CAN,2017,11.74
+Canada,CAN,2018,11.78
+Canada,CAN,2020,11.72
+Central African Republic,CAF,2020,2.7
+Chad,TCD,2010,2.78
+Chad,TCD,2017,2.64
+Chad,TCD,2018,2.87
+Chad,TCD,2020,2.83
+Chile,CHL,2010,9.02
+Chile,CHL,2017,9.57
+Chile,CHL,2018,9.69
+Chile,CHL,2020,9.41
+China,CHN,2017,9.67
+China,CHN,2018,9.17
+China,CHN,2020,9.27
+Colombia,COL,2010,8.23
+Colombia,COL,2017,8.46
+Colombia,COL,2018,8.52
+Colombia,COL,2020,8.62
+Comoros,COM,2017,5.3
+Comoros,COM,2018,5.06
+Comoros,COM,2020,5.13
+Congo,COG,2010,5.6
+Congo,COG,2017,5.22
+Congo,COG,2018,5.29
+Congo,COG,2020,5.29
+Costa Rica,CRI,2010,8.45
+Costa Rica,CRI,2017,8.58
+Costa Rica,CRI,2018,8.5
+Costa Rica,CRI,2020,8.99
+Cote d'Ivoire,CIV,2010,3.02
+Cote d'Ivoire,CIV,2017,4.21
+Cote d'Ivoire,CIV,2018,4.55
+Cote d'Ivoire,CIV,2020,4.81
+Croatia,HRV,2010,10.32
+Croatia,HRV,2017,10.75
+Croatia,HRV,2018,10.81
+Croatia,HRV,2020,10.45
+Cyprus,CYP,2010,9.81
+Cyprus,CYP,2017,10.87
+Cyprus,CYP,2018,10.92
+Cyprus,CYP,2020,10.92
+Czechia,CZE,2010,10.84
+Czechia,CZE,2017,11.65
+Czechia,CZE,2018,11.34
+Czechia,CZE,2020,11.12
+Democratic Republic of Congo,COD,2017,4.67
+Democratic Republic of Congo,COD,2018,4.53
+Democratic Republic of Congo,COD,2020,4.53
+Denmark,DNK,2010,11.09
+Denmark,DNK,2017,11.42
+Denmark,DNK,2018,11.37
+Denmark,DNK,2020,11.1
+Dominica,DMA,2018,8.16
+Dominica,DMA,2020,8.01
+Dominican Republic,DOM,2017,6.33
+Dominican Republic,DOM,2018,6.68
+Dominican Republic,DOM,2020,6.56
+East Timor,TLS,2010,5.6
+East Timor,TLS,2017,5.86
+East Timor,TLS,2018,6.29
+East Timor,TLS,2020,6.29
+Ecuador,ECU,2010,7.34
+Ecuador,ECU,2017,8.86
+Ecuador,ECU,2018,8.75
+Ecuador,ECU,2020,8.7
+Egypt,EGY,2010,6.49
+Egypt,EGY,2017,6.34
+Egypt,EGY,2018,6.5
+Egypt,EGY,2020,6.53
+El Salvador,SLV,2017,6.55
+El Salvador,SLV,2018,7.63
+El Salvador,SLV,2020,7.64
+Estonia,EST,2010,11.24
+Estonia,EST,2017,11.36
+Estonia,EST,2018,11.69
+Estonia,EST,2020,11.72
+Eswatini,SWZ,2010,4.09
+Eswatini,SWZ,2017,5.74
+Eswatini,SWZ,2018,4.53
+Eswatini,SWZ,2020,4.53
+Ethiopia,ETH,2017,4.51
+Ethiopia,ETH,2018,4.49
+Ethiopia,ETH,2020,4.35
+Europe,,2010,10.6
+Europe,,2017,11.23
+Europe,,2018,11.1
+Europe,,2020,10.78
+European Union (27),,2010,10.85
+European Union (27),,2017,11.17
+European Union (27),,2018,11.02
+European Union (27),,2020,10.81
+Fiji,FJI,2020,6.95
+Finland,FIN,2010,12.21
+Finland,FIN,2017,12.05
+Finland,FIN,2018,12.05
+Finland,FIN,2020,11.74
+France,FRA,2010,11.25
+France,FRA,2017,11.3
+France,FRA,2018,11.17
+France,FRA,2020,11.27
+Gabon,GAB,2017,6.03
+Gabon,GAB,2018,6.02
+Gabon,GAB,2020,6.02
+Gambia,GMB,2010,4.26
+Gambia,GMB,2017,4.84
+Gambia,GMB,2018,5.0
+Gambia,GMB,2020,5.38
+Georgia,GEO,2010,7.89
+Georgia,GEO,2017,8.88
+Georgia,GEO,2018,9.15
+Georgia,GEO,2020,8.27
+Germany,DEU,2010,11.26
+Germany,DEU,2017,11.74
+Germany,DEU,2018,11.26
+Germany,DEU,2020,11.03
+Ghana,GHA,2017,5.7
+Ghana,GHA,2018,5.83
+Ghana,GHA,2020,5.96
+Greece,GRC,2010,10.46
+Greece,GRC,2017,9.77
+Greece,GRC,2018,10.07
+Greece,GRC,2020,9.96
+Grenada,GRD,2018,7.74
+Grenada,GRD,2020,8.27
+Guatemala,GTM,2010,6.07
+Guatemala,GTM,2017,6.29
+Guatemala,GTM,2018,6.2
+Guatemala,GTM,2020,6.3
+Guinea,GIN,2017,4.54
+Guinea,GIN,2018,4.61
+Guinea,GIN,2020,4.57
+Guyana,GUY,2017,6.69
+Guyana,GUY,2018,6.76
+Guyana,GUY,2020,6.76
+Haiti,HTI,2017,6.29
+Haiti,HTI,2018,6.15
+Haiti,HTI,2020,6.15
+High-income countries,,2010,10.8
+High-income countries,,2017,11.21
+High-income countries,,2018,11.05
+High-income countries,,2020,10.81
+Honduras,HND,2017,6.38
+Honduras,HND,2018,6.13
+Honduras,HND,2020,6.13
+Hong Kong,HKG,2010,11.56
+Hong Kong,HKG,2017,12.07
+Hong Kong,HKG,2018,12.04
+Hong Kong,HKG,2020,11.89
+Hungary,HUN,2010,10.68
+Hungary,HUN,2017,10.74
+Hungary,HUN,2018,10.69
+Hungary,HUN,2020,10.27
+Iceland,ISL,2010,10.97
+Iceland,ISL,2017,10.65
+Iceland,ISL,2018,10.71
+Iceland,ISL,2020,10.72
+India,IND,2017,5.78
+India,IND,2018,6.92
+India,IND,2020,7.1
+Indonesia,IDN,2010,7.23
+Indonesia,IDN,2017,7.93
+Indonesia,IDN,2018,7.93
+Indonesia,IDN,2020,7.83
+Iran,IRN,2010,7.95
+Iran,IRN,2017,8.07
+Iran,IRN,2018,8.19
+Iran,IRN,2020,8.19
+Iraq,IRQ,2017,4.0
+Iraq,IRQ,2018,4.0
+Iraq,IRQ,2020,4.03
+Ireland,IRL,2010,11.3
+Ireland,IRL,2017,11.8
+Ireland,IRL,2018,11.96
+Ireland,IRL,2020,11.59
+Israel,ISR,2010,10.42
+Israel,ISR,2017,11.08
+Israel,ISR,2018,11.09
+Israel,ISR,2020,10.59
+Italy,ITA,2010,10.93
+Italy,ITA,2017,11.16
+Italy,ITA,2018,10.89
+Italy,ITA,2020,10.45
+Jamaica,JAM,2017,7.25
+Jamaica,JAM,2018,7.17
+Jamaica,JAM,2020,7.06
+Japan,JPN,2010,12.0
+Japan,JPN,2017,12.29
+Japan,JPN,2018,12.29
+Japan,JPN,2020,11.74
+Jordan,JOR,2010,7.88
+Jordan,JOR,2017,7.61
+Jordan,JOR,2018,7.55
+Jordan,JOR,2020,7.67
+Kazakhstan,KAZ,2010,9.0
+Kazakhstan,KAZ,2017,11.47
+Kazakhstan,KAZ,2018,11.8
+Kazakhstan,KAZ,2020,9.13
+Kenya,KEN,2017,7.79
+Kenya,KEN,2018,8.41
+Kenya,KEN,2020,8.47
+Kiribati,KIR,2017,7.09
+Kiribati,KIR,2018,6.87
+Kiribati,KIR,2020,7.38
+Kosovo,OWID_KOS,2017,7.7
+Kosovo,OWID_KOS,2018,7.91
+Kosovo,OWID_KOS,2020,7.87
+Kuwait,KWT,2010,7.73
+Kuwait,KWT,2017,7.63
+Kuwait,KWT,2018,7.43
+Kuwait,KWT,2020,7.38
+Kyrgyzstan,KGZ,2017,8.44
+Kyrgyzstan,KGZ,2018,8.64
+Kyrgyzstan,KGZ,2020,8.65
+Laos,LAO,2017,6.39
+Laos,LAO,2018,6.31
+Laos,LAO,2020,6.25
+Latvia,LVA,2010,10.71
+Latvia,LVA,2017,11.27
+Latvia,LVA,2018,11.56
+Latvia,LVA,2020,10.98
+Lebanon,LBN,2017,6.83
+Lebanon,LBN,2018,6.58
+Lebanon,LBN,2020,6.34
+Lesotho,LSO,2010,5.38
+Lesotho,LSO,2017,5.5
+Lesotho,LSO,2018,6.31
+Lesotho,LSO,2020,6.31
+Liberia,LBR,2017,2.34
+Liberia,LBR,2018,2.21
+Liberia,LBR,2020,2.21
+Lithuania,LTU,2010,10.95
+Lithuania,LTU,2017,11.17
+Lithuania,LTU,2018,11.37
+Lithuania,LTU,2020,10.98
+Low-income countries,,2017,4.32
+Low-income countries,,2018,4.34
+Low-income countries,,2020,4.31
+Lower-middle-income countries,,2017,6.26
+Lower-middle-income countries,,2018,6.82
+Lower-middle-income countries,,2020,6.88
+Luxembourg,LUX,2010,10.18
+Luxembourg,LUX,2017,9.91
+Luxembourg,LUX,2018,9.93
+Luxembourg,LUX,2020,9.8
+Macao,MAC,2010,9.18
+Macao,MAC,2017,11.0
+Macao,MAC,2018,11.07
+Macao,MAC,2020,11.57
+Madagascar,MDG,2010,5.12
+Madagascar,MDG,2017,4.19
+Madagascar,MDG,2018,4.71
+Madagascar,MDG,2020,4.71
+Malawi,MWI,2010,5.14
+Malawi,MWI,2017,5.39
+Malawi,MWI,2018,5.51
+Malawi,MWI,2020,5.51
+Malaysia,MYS,2010,8.29
+Malaysia,MYS,2017,9.11
+Malaysia,MYS,2018,9.34
+Malaysia,MYS,2020,8.89
+Mali,MLI,2017,2.74
+Mali,MLI,2018,2.86
+Mali,MLI,2020,2.58
+Malta,MLT,2010,9.73
+Malta,MLT,2017,10.08
+Malta,MLT,2018,10.19
+Malta,MLT,2020,10.19
+Marshall Islands,MHL,2018,5.1
+Marshall Islands,MHL,2020,5.66
+Mauritania,MRT,2017,3.42
+Mauritania,MRT,2018,4.03
+Mauritania,MRT,2020,4.23
+Mauritius,MUS,2010,9.05
+Mauritius,MUS,2017,9.46
+Mauritius,MUS,2018,9.45
+Mauritius,MUS,2020,9.41
+Mexico,MEX,2010,8.5
+Mexico,MEX,2017,8.64
+Mexico,MEX,2018,8.81
+Mexico,MEX,2020,8.82
+Micronesia (country),FSM,2018,6.2
+Micronesia (country),FSM,2020,7.19
+Moldova,MDA,2010,7.91
+Moldova,MDA,2017,8.21
+Moldova,MDA,2018,8.25
+Moldova,MDA,2020,8.29
+Mongolia,MNG,2017,9.45
+Mongolia,MNG,2018,9.19
+Mongolia,MNG,2020,9.15
+Montenegro,MNE,2010,8.02
+Montenegro,MNE,2017,8.55
+Montenegro,MNE,2018,8.72
+Montenegro,MNE,2020,8.91
+Morocco,MAR,2010,5.75
+Morocco,MAR,2017,6.23
+Morocco,MAR,2018,6.05
+Morocco,MAR,2020,6.32
+Mozambique,MOZ,2017,4.39
+Mozambique,MOZ,2018,4.32
+Mozambique,MOZ,2020,4.47
+Myanmar,MMR,2017,6.7
+Myanmar,MMR,2018,6.67
+Myanmar,MMR,2020,6.79
+Namibia,NAM,2010,5.41
+Namibia,NAM,2017,5.82
+Namibia,NAM,2018,6.13
+Namibia,NAM,2020,6.11
+Nauru,NRU,2020,6.51
+Nepal,NPL,2017,6.89
+Nepal,NPL,2018,7.11
+Nepal,NPL,2020,7.23
+Netherlands,NLD,2010,11.74
+Netherlands,NLD,2017,11.71
+Netherlands,NLD,2018,11.76
+Netherlands,NLD,2020,11.54
+New Zealand,NZL,2010,11.52
+New Zealand,NZL,2017,11.25
+New Zealand,NZL,2018,11.33
+New Zealand,NZL,2020,11.39
+Nicaragua,NIC,2017,7.26
+Nicaragua,NIC,2018,6.75
+Nicaragua,NIC,2020,6.75
+Niger,NER,2017,2.61
+Niger,NER,2018,2.69
+Niger,NER,2020,2.68
+Nigeria,NGA,2017,4.25
+Nigeria,NGA,2018,5.04
+Nigeria,NGA,2020,5.04
+North America,,2018,9.88
+North America,,2020,9.74
+North Macedonia,MKD,2010,7.05
+North Macedonia,MKD,2017,6.82
+North Macedonia,MKD,2018,6.82
+North Macedonia,MKD,2020,7.3
+Norway,NOR,2010,11.3
+Norway,NOR,2017,11.24
+Norway,NOR,2018,11.21
+Norway,NOR,2020,11.23
+Oceania,,2018,9.92
+Oceania,,2020,9.76
+Oman,OMN,2010,7.48
+Oman,OMN,2017,8.9
+Oman,OMN,2018,8.73
+Oman,OMN,2020,8.64
+Pakistan,PAK,2017,4.78
+Pakistan,PAK,2018,5.07
+Pakistan,PAK,2020,5.08
+Palau,PLW,2018,8.25
+Palau,PLW,2020,8.69
+Palestine,PSE,2017,7.5
+Palestine,PSE,2018,7.89
+Palestine,PSE,2020,8.05
+Panama,PAN,2010,6.91
+Panama,PAN,2017,7.19
+Panama,PAN,2018,6.81
+Panama,PAN,2020,6.48
+Papua New Guinea,PNG,2017,4.71
+Papua New Guinea,PNG,2018,5.91
+Papua New Guinea,PNG,2020,6.0
+Paraguay,PRY,2010,6.95
+Paraguay,PRY,2017,7.1
+Paraguay,PRY,2018,6.98
+Paraguay,PRY,2020,6.98
+Peru,PER,2010,7.72
+Peru,PER,2017,8.28
+Peru,PER,2018,8.45
+Peru,PER,2020,8.63
+Philippines,PHL,2017,8.37
+Philippines,PHL,2018,8.35
+Philippines,PHL,2020,7.49
+Poland,POL,2010,10.69
+Poland,POL,2017,11.34
+Poland,POL,2018,11.52
+Poland,POL,2020,11.37
+Portugal,PRT,2010,11.01
+Portugal,PRT,2017,11.46
+Portugal,PRT,2018,11.56
+Portugal,PRT,2020,11.31
+Qatar,QAT,2010,7.96
+Qatar,QAT,2017,8.5
+Qatar,QAT,2018,8.73
+Qatar,QAT,2020,8.78
+Romania,ROU,2010,8.94
+Romania,ROU,2017,8.81
+Romania,ROU,2018,8.61
+Romania,ROU,2020,8.37
+Russia,RUS,2010,9.81
+Russia,RUS,2017,11.9
+Russia,RUS,2018,11.78
+Russia,RUS,2020,10.9
+Rwanda,RWA,2017,3.75
+Rwanda,RWA,2018,3.89
+Rwanda,RWA,2020,3.93
+Saint Kitts and Nevis,KNA,2018,8.19
+Saint Kitts and Nevis,KNA,2020,8.48
+Saint Lucia,LCA,2018,8.2
+Saint Lucia,LCA,2020,8.48
+Saint Vincent and the Grenadines,VCT,2018,7.8
+Saint Vincent and the Grenadines,VCT,2020,7.71
+Samoa,WSM,2018,6.65
+Samoa,WSM,2020,7.25
+Saudi Arabia,SAU,2010,7.43
+Saudi Arabia,SAU,2017,8.1
+Saudi Arabia,SAU,2018,8.01
+Saudi Arabia,SAU,2020,7.89
+Senegal,SEN,2010,4.52
+Senegal,SEN,2017,4.78
+Senegal,SEN,2018,4.86
+Senegal,SEN,2020,4.84
+Serbia,SRB,2010,9.43
+Serbia,SRB,2017,11.15
+Serbia,SRB,2018,11.21
+Serbia,SRB,2020,9.75
+Seychelles,SYC,2010,8.55
+Seychelles,SYC,2017,10.14
+Seychelles,SYC,2018,9.67
+Seychelles,SYC,2020,9.7
+Sierra Leone,SLE,2017,4.52
+Sierra Leone,SLE,2018,4.66
+Sierra Leone,SLE,2020,4.85
+Singapore,SGP,2010,12.45
+Singapore,SGP,2017,12.9
+Singapore,SGP,2018,12.94
+Singapore,SGP,2020,12.81
+Slovakia,SVK,2010,10.24
+Slovakia,SVK,2017,10.38
+Slovakia,SVK,2018,10.1
+Slovakia,SVK,2020,9.8
+Slovenia,SVN,2010,11.19
+Slovenia,SVN,2017,11.61
+Slovenia,SVN,2018,11.62
+Slovenia,SVN,2020,11.37
+Solomon Islands,SLB,2017,5.34
+Solomon Islands,SLB,2018,5.02
+Solomon Islands,SLB,2020,4.68
+South Africa,ZAF,2010,6.24
+South Africa,ZAF,2017,5.11
+South Africa,ZAF,2018,5.57
+South Africa,ZAF,2020,5.6
+South America,,2010,7.85
+South America,,2017,8.08
+South America,,2018,8.17
+South America,,2020,8.2
+South Korea,KOR,2010,12.25
+South Korea,KOR,2017,12.24
+South Korea,KOR,2018,12.25
+South Korea,KOR,2020,11.68
+South Sudan,SSD,2017,2.28
+South Sudan,SSD,2018,2.51
+South Sudan,SSD,2020,2.51
+Spain,ESP,2010,10.27
+Spain,ESP,2017,10.78
+Spain,ESP,2018,10.66
+Spain,ESP,2020,10.51
+Sri Lanka,LKA,2017,8.3
+Sri Lanka,LKA,2018,8.37
+Sri Lanka,LKA,2020,8.46
+Sudan,SDN,2017,4.42
+Sudan,SDN,2018,4.3
+Sudan,SDN,2020,4.3
+Sweden,SWE,2010,11.12
+Sweden,SWE,2017,11.67
+Sweden,SWE,2018,11.71
+Sweden,SWE,2020,11.58
+Switzerland,CHE,2010,11.22
+Switzerland,CHE,2017,11.13
+Switzerland,CHE,2018,11.11
+Switzerland,CHE,2020,10.93
+Tajikistan,TJK,2017,7.67
+Tajikistan,TJK,2018,7.72
+Tajikistan,TJK,2020,6.79
+Tanzania,TZA,2017,4.82
+Tanzania,TZA,2018,4.47
+Tanzania,TZA,2020,4.48
+Thailand,THA,2010,8.45
+Thailand,THA,2017,8.64
+Thailand,THA,2018,8.86
+Thailand,THA,2020,8.68
+Togo,TGO,2010,4.54
+Togo,TGO,2017,5.57
+Togo,TGO,2018,5.71
+Togo,TGO,2020,5.97
+Tonga,TON,2017,6.55
+Tonga,TON,2018,6.85
+Tonga,TON,2020,7.14
+Trinidad and Tobago,TTO,2010,8.13
+Trinidad and Tobago,TTO,2017,9.13
+Trinidad and Tobago,TTO,2018,9.12
+Trinidad and Tobago,TTO,2020,9.12
+Tunisia,TUN,2010,6.8
+Tunisia,TUN,2017,6.27
+Tunisia,TUN,2018,6.37
+Tunisia,TUN,2020,6.49
+Turkey,TUR,2010,9.12
+Turkey,TUR,2017,8.9
+Turkey,TUR,2018,8.86
+Turkey,TUR,2020,9.23
+Tuvalu,TUV,2017,7.36
+Tuvalu,TUV,2018,5.81
+Tuvalu,TUV,2020,6.0
+Uganda,UGA,2010,3.92
+Uganda,UGA,2017,4.45
+Uganda,UGA,2018,4.33
+Uganda,UGA,2020,4.34
+Ukraine,UKR,2010,10.27
+Ukraine,UKR,2017,10.2
+Ukraine,UKR,2018,10.12
+Ukraine,UKR,2020,9.87
+United Arab Emirates,ARE,2010,8.79
+United Arab Emirates,ARE,2017,9.49
+United Arab Emirates,ARE,2018,9.72
+United Arab Emirates,ARE,2020,9.65
+United Kingdom,GBR,2010,11.32
+United Kingdom,GBR,2017,11.48
+United Kingdom,GBR,2018,11.46
+United Kingdom,GBR,2020,11.54
+United States,USA,2010,10.35
+United States,USA,2017,11.14
+United States,USA,2018,10.78
+United States,USA,2020,10.56
+Upper-middle-income countries,,2010,8.29
+Upper-middle-income countries,,2017,9.19
+Upper-middle-income countries,,2018,8.93
+Upper-middle-income countries,,2020,8.91
+Uruguay,URY,2010,8.49
+Uruguay,URY,2017,8.38
+Uruguay,URY,2018,8.65
+Uruguay,URY,2020,8.55
+Uzbekistan,UZB,2020,9.13
+Vanuatu,VUT,2017,6.06
+Vanuatu,VUT,2018,5.37
+Vanuatu,VUT,2020,5.62
+Vietnam,VNM,2010,10.08
+Vietnam,VNM,2017,10.21
+Vietnam,VNM,2018,10.64
+Vietnam,VNM,2020,10.68
+Yemen,YEM,2017,4.13
+Yemen,YEM,2018,4.18
+Yemen,YEM,2020,4.18
+Zambia,ZMB,2017,5.25
+Zambia,ZMB,2018,5.02
+Zambia,ZMB,2020,5.04
+Zimbabwe,ZWE,2010,6.84
+Zimbabwe,ZWE,2017,6.35
+Zimbabwe,ZWE,2018,7.01
+Zimbabwe,ZWE,2020,7.01
